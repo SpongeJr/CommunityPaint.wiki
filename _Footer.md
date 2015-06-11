@@ -1,0 +1,1 @@
+CommunityPaint is an open source project by, of, and for Khan Academy learners.
