@@ -10,5 +10,8 @@ Around June 3 or 4, 2015, @spongejr on Khan Academy started work on SpongePaint.
 ## The move to GitHub
 The first version of "CommunityPaint" was added on June 10, 2015.
 
+## Version 0.7
+A major landmark. Happened on June 14, 2015.
+
 ## Help make history!
 If you're a Khan Academy learner, this is your project, too! More about that to come...
